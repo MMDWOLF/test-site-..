@@ -1,0 +1,93 @@
+body {
+  background-color: #121212;
+  font-family: "Vazir", sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background-color: #1f1f1f;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 15px;
+}
+
+.text-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.text-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* رنگ‌ها */
+.text-card.green { background-color: #2ecc71; }
+.text-card.red { background-color: #e74c3c; }
+.text-card.blue { background-color: #3498db; }
+.text-card.yellow { background-color: #f1c40f; color: #000; }
+.text-card.purple { background-color: #9b59b6; }
+.text-card.orange { background-color: #e67e22; }
+.text-card.pink { background-color: #fd79a8; }
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #1f1f1f;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* فرم ثبت نظر */
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.feedback input, .feedback textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+.feedback button {
+  background-color: #e67e22;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.feedback button:hover {
+  background-color: #d35400;
+}
+
+#feedbackResult {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #2ecc71;
+}
